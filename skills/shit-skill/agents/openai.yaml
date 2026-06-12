@@ -1,0 +1,4 @@
+interface:
+  display_name: "Your Skill Name"
+  short_description: "Replace with a short skill summary"
+  default_prompt: "Use $your-skill-name to ..."
