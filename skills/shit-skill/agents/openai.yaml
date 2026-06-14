@@ -1,4 +1,4 @@
 interface:
-  display_name: "Your Skill Name"
-  short_description: "Replace with a short skill summary"
-  default_prompt: "Use $your-skill-name to ..."
+  display_name: "Shit Skill"
+  short_description: "Simple, explicit coding conventions"
+  default_prompt: "Use $shit-skill when writing or revising code."
